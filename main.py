@@ -5,10 +5,10 @@ from kivy.core.window import Window
 
 # import la la logique python (pour chaque page de l'app)
 
-from controllers.Template import AppScreen
-from controllers.Budget import BudgetScreen
-from controllers.Categorie import CategorieScreen
-from controllers.Transaction import TransacScreen
+from controllers.template import AppScreen
+from controllers.budget import BudgetScreen
+from controllers.categorie import CategorieScreen
+from controllers.transaction import TransacScreen
 
 # Import de la base de donnees
 
