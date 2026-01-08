@@ -2,7 +2,7 @@
 
 import sqlite3
 
-DB_NAME = "data/monbudget.db"
+DB_NAME = "data/monbudget.db" # defini le nom et l'emplacement de la base de donnees
 
 def get_connection():
     """
