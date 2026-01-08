@@ -10,6 +10,10 @@ from controllers.Budget import BudgetScreen
 from controllers.Categorie import CategorieScreen
 from controllers.Transaction import TransacScreen
 
+# Import de la base de donnees
+
+from data.initialiser_bdd import init_database
+
 
 #--- CONFIGUER LA TAILLE DE L'ÉCRAN (MOBILE)---
 #Window.size = (360, 640)
@@ -33,4 +37,11 @@ class MainApp(MDApp):
 
 
 if __name__ == "__main__":
+
+    # 1. Creation de la base donnees si elle n'existe pas
+    init_database()
+
+    print("🧘 Base de donnees initialisee avec succes.")
+
+    # 2. lancement de l'application 
     MainApp().run()
