@@ -5,7 +5,6 @@
 - date_creation
 - date_modification
 
-
 # 2. Compte
 - id_compte (PK)
 - id_utilisateur (FK)

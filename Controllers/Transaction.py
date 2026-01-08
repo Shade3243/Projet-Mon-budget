@@ -22,7 +22,7 @@ from kivymd.uix.button import MDRaisedButton
 
 
 #importation des données
-from Controllers.Categorie import Categorie_Card
+from controllers.Categorie import Categorie_Card
 
 # LE SCREEN MANAGER POUR NAVIGUER ENTRE LES DEUX PAGES (TRANSACTION ET AJOUTER TRANSACTION)
 class TransacScreen_Manager(MDScreenManager):
